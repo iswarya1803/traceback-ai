@@ -17,7 +17,7 @@ Traditional lost-and-found boards are passive listings that leave owners scrolli
 🛠️ **Google Cloud & Tech Stack:**
 React + TypeScript + Vite + Tailwind CSS + Framer Motion + React Three Fiber | Node.js + Express + Zod | Gemini API (`@google/genai`) | Cloud Firestore | Firebase Authentication | Google Secret Manager | Google Cloud Run | Vitest + Supertest.
 
-🔗 GitHub Repository: `<INSERT_PUBLIC_GITHUB_URL>.git`
-🌐 Live Cloud Run App: `<INSERT_PUBLIC_CLOUD_RUN_URL>`
+🔗 GitHub Repository: https://github.com/iswarya1803/traceback-ai.git
+🌐 Live Vercel App: https://traceback-ai-iswaryakankatala1803-1285s-projects.vercel.app
 
 #PromptWars #NIATAurora #GoogleCloud #GeminiAPI #CloudRun #Firebase #AI #AutonomousAgents #FullStack #WebDevelopment

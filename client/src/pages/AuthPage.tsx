@@ -26,7 +26,10 @@ export function AuthPage() {
     setError('');
     setBusy(true);
     try {
-      if (mode === 'signin') {
+      if (!isFirebaseClientConfigured) {
+        const slug = email.split('@')[0]?.replace(/[^a-zA-Z0-9_-]/g, '') || 'user';
+        await signInDemo(`demo-${slug}`, role, displayName || slug);
+      } else if (mode === 'signin') {
         await signInEmail(email, password);
       } else {
         await signUpEmail(email, password, displayName || 'TraceBack User', role);
@@ -159,7 +162,7 @@ export function AuthPage() {
 
             <button
               type="submit"
-              disabled={busy || !isFirebaseClientConfigured}
+              disabled={busy}
               className="w-full rounded-xl bg-[#00D9FF] py-2.5 text-sm font-semibold text-[#060B18] transition hover:bg-[#33E1FF] disabled:opacity-40"
             >
               {mode === 'signin' ? 'Sign In with Email' : 'Create Account'}
