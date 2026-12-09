@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+node_modules
+**/node_modules
+.env
+.env.*
+coverage
+tests
+.data
+uploads
+*.log

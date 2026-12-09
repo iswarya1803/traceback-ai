@@ -1,0 +1,15 @@
+node_modules
+**/node_modules
+.git
+.github
+.env
+.env.*
+dist
+**/dist
+coverage
+tests
+docs
+*.md
+!README.md
+.data
+uploads

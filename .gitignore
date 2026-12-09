@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*service-account*.json
+*.pem
+*.key
+credentials.json
+
+# Build & Coverage
+dist/
+**/dist/
+build/
+coverage/
+**/coverage/
+.vite/
+*.tsbuildinfo
+
+# Local uploads & DBs
+uploads/
+*.sqlite
+*.db
+.data/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/
